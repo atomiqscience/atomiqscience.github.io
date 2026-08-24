@@ -1,0 +1,281 @@
+/*=== MEDIA QUERY ===*/
+html {
+  background-color: #ffffff;
+  color: #555555;
+}
+
+body {
+  background-color: #ffffff;
+  font-family: "Anaheim", sans-serif;
+  color: #737f8a;
+  -webkit-font-smoothing: antialiased;
+}
+
+/*=================================================================
+  Navigation
+==================================================================*/
+.navigation {
+  background-color: #4db5b5;
+  width: 100%;
+  margin-bottom: 0;
+}
+
+.hero-area {
+  align-items: flex-centre;
+  padding-bottom: 35vh;
+}
+.hero-area .block h1 {
+  font-size: 60px;
+}
+
+/* =========================================================
+   ATOMIQ — Our Approach
+   ========================================================= */
+
+.atomiq-approach {
+  padding: 60px 0;
+}
+
+.atomiq-approach-image {
+  width: 80%;
+  margin: 0 auto;
+}
+
+.atomiq-approach-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/*=================================================================
+  Services section
+==================================================================*/
+
+.service-block .capability-icon {
+  width: 55px;
+  height: 55px;
+  object-fit: contain;
+  display: inline-block;
+}
+
+
+/* ================================================================
+   ATOMIQ TEAM — PHOTO FLIP
+   ================================================================ */
+
+/* Keep the original Meghna card layout, but make the card white */
+.team-member {
+  background-color: #ffffff !important;
+}
+
+
+/* ------------------------------------------------
+   Flip container
+   ------------------------------------------------ */
+
+.member-photo {
+  perspective: 1000px;
+}
+
+
+/* ------------------------------------------------
+   The two-sided card
+   ------------------------------------------------ */
+
+.team-flip-card {
+  position: relative;
+  width: 100%;
+  height: 100%;
+
+  transform-style: preserve-3d;
+  -webkit-transform-style: preserve-3d;
+
+  transition: transform 0.7s ease;
+}
+
+
+/* Flip when mouse is over the photograph */
+.member-photo:hover .team-flip-card {
+  transform: rotateY(180deg);
+}
+
+
+/* ------------------------------------------------
+   Front and back
+   ------------------------------------------------ */
+
+.team-flip-front,
+.team-flip-back {
+  position: relative;
+
+  width: 100%;
+
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+
+/* Front illustration */
+.team-flip-front {
+  z-index: 2;
+}
+
+
+/* Back photograph */
+.team-flip-back {
+  position: absolute;
+  top: 0;
+  left: 0;
+
+  transform: rotateY(180deg);
+}
+
+
+/* ------------------------------------------------
+   Images
+   ------------------------------------------------ */
+
+.team-flip-front img,
+.team-flip-back img {
+  display: block;
+
+  width: 100%;
+  height: auto;
+
+  transform: none !important;
+  transition: none !important;
+}
+
+
+/* Disable Meghna's original image zoom */
+.member-photo:hover img {
+  transform: none !important;
+}
+
+
+/* Remove the old green/blue Meghna hover mask */
+.member-photo .mask {
+  display: none !important;
+}
+
+/*=================================================================
+  ATOMIQ — Equal Height Capability Cards
+==================================================================*/
+
+#services .service-block {
+  height: 360px;
+  box-sizing: border-box;
+}
+
+/* Keep all cards vertically consistent */
+#services .col-lg-4 {
+  display: flex;
+}
+
+#services .service-block {
+  width: 100%;
+}
+
+/*=================================================================
+  Navigation
+==================================================================*/
+ .navigation {
+  background-color: #4db5b5;
+  width: 100%;
+  margin-bottom: 0;
+}
+
+.navbar-nav > li > a {
+  font-size: 24px;
+  font-weight: 500;
+  color: #FFFFFF !important;
+}
+
+.navbar-nav > li > a:hover,
+.navbar-nav > li > a:focus,
+.navbar-nav > li.active > a {
+  color: #F28C18 !important;
+}
+
+/*=================================================================
+  Basic Setup
+==================================================================*/
+.bg-one {
+  background-color: #ffffff;
+}
+
+.bg-dark {
+  background: #242930;
+}
+
+/*=================================================================
+  About us section
+==================================================================*/
+.about .block {
+  background: #ffffff;
+  padding: 30px;
+  border-top: 2px solid rgba(236, 239, 241, 0.07);
+  border-bottom: 2px solid transparent;
+  border-left: 2px solid rgba(236, 239, 241, 0.07);
+  border-right: 2px solid transparent;
+  transition: .5s all;
+  margin-bottom: 20px ;
+  box-shadow: 2px 2px 5px rgba(44, 44, 44, 0.3), 13px 13px 0 rgba(255, 255, 255, 0.7);
+}
+
+.about .block:hover {
+  border-bottom: 2px solid #57cbcc;
+}
+
+.about .block:hover .icon-box {
+  -webkit-transform: translateY(-10px);
+  transform: translateY(-10px);
+}
+
+.about .block .icon-box {
+  position: relative;
+  width: 160px;
+  height: 92.38px;
+  background-color: transparent;
+  margin: 46.19px auto 60px;
+  padding: 20px 0;
+  border-left: 2px solid #242930;
+  border-right: 2px solid #242930;
+  font-size: 50px ;
+  -webkit-transform: translateZ(0px);
+  transform: translateZ(0px);
+  transition-duration: 0.3s;
+  transition-property: -webkit-transform;
+  transition-property: transform;
+  transition-property: transform, -webkit-transform;
+}
+
+.about .block .icon-box:after,
+.about .block .icon-box:before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  width: 113.14px;
+  height: 113.14px;
+  background-color: inherit;
+  left: 20.4315px;
+  -webkit-transform: scaleY(0.5774) rotate(-45deg);
+  transform: scaleY(0.5774) rotate(-45deg);
+}
+
+.about .block .icon-box:before {
+  top: -56.5685px;
+  border-top: 2px solid #242930;
+  border-right: 2px solid #242930;
+}
+
+.about .block .icon-box:after {
+  bottom: -56.5685px;
+  border-bottom: 2px solid #242930;
+  border-left: 2px solid #242930;
+}
+
+.about .block .icon-box h3 {
+  color: #afbac4;
+}
+

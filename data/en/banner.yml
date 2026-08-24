@@ -1,0 +1,12 @@
+############################### Banner ################################
+banner:
+  enable : true
+  bg_image_webp : "images/backgrounds/hero-area.webp"
+  bg_image : "images/backgrounds/hero-area.jpg"
+  icon : "" # themify icon pack : https://themify.me/themify-icons
+  title : "From Fundamental Science to Future Technologies"
+  content : "ATOMIQ integrates scientific research, computational modelling, artificial intelligence and experimental innovation to develop intelligent, sustainable and scalable technology solutions"
+  button:
+    enable : true
+    label : "Explore Us"
+    link : "#services"

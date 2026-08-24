@@ -1,0 +1,32 @@
+############################## Contact #############################
+
+contact:
+  enable: true
+
+  title: "Contact Us"
+
+  subtitle: "Let's Connect"
+
+  content: "We welcome opportunities for scientific collaboration, research partnerships, technology development and specialised R&D engagements."
+
+  # Contact details
+  contact_list:
+
+    - icon: ti-location-pin
+      info: "ATOMIQ Science and Technologies Private Limited, Villa No 23, Sunrise Villas by Tierra, Patancheru, Sangareddy, Telangana – 502319, India"
+
+    - icon: ti-mobile
+      info: "Phone: +91 83319 31947"
+
+    - icon: ti-email
+      info: "Email: contact.atomiq@gmail.com"
+
+  # Contact form
+  contact_form:
+    enable: true
+    form_action: "#"
+    name: "Your Name"
+    email: "Your Email"
+    subject: "Subject"
+    message: "Message"
+    submit: "Send Message"

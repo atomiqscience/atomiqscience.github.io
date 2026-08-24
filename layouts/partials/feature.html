@@ -1,0 +1,15 @@
+{{ $data := index site.Data site.Language.Lang }}
+
+{{ if $data.feature.feature.enable }}
+  {{ with $data.feature.feature }}
+
+    <!-- Start Our Approach -->
+    <section class="section-bg about-2 atomiq-approach" id="feature">
+      <div class="atomiq-approach-image">
+        {{ partial "image" (dict "Src" .image "Alt" .title) }}
+      </div>
+    </section>
+    <!-- /Our Approach -->
+
+  {{ end }}
+{{ end }}

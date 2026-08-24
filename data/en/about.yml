@@ -1,0 +1,18 @@
+############################# About ###################################
+about:
+  enable: true
+  title: "Our Approach"
+
+  about_item:
+
+    - icon: "ti-light-bulb"
+      title: "Science-Driven"
+      content: "We begin with fundamental scientific understanding and apply knowledge from physics, chemistry, materials science and related disciplines to address complex technological challenges."
+
+    - icon: "ti-pulse"
+      title: "AI-Enabled"
+      content: "We combine computational modelling, scientific data and artificial intelligence to improve prediction, accelerate discovery and guide the development of promising solutions."
+
+    - icon: "ti-loop"
+      title: "Integrated Innovation"
+      content: "Our approach connects scientific understanding, simulation, AI and experimental validation to help transform ideas into technologies, processes and scalable solutions."

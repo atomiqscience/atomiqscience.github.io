@@ -1,0 +1,39 @@
+############################# Our Approach ###################################
+feature:
+  enable: true
+
+  image: images/about/about-business-man.jpg
+  image_webp: images/about/about-business-man.webp
+
+  title: "From Scientific Understanding to Technology"
+
+  content: >
+    ATOMIQ connects scientific understanding with computational modelling,
+    artificial intelligence, experimentation and engineering to move from
+    complex problems to practical technology solutions.
+
+  feature_item:
+
+    - title: "Understand"
+      icon: "ti-search"
+      content: >
+        Define the scientific or engineering problem through fundamental
+        principles, evidence, data and rigorous analysis.
+
+    - title: "Model & Predict"
+      icon: "ti-stats-up"
+      content: >
+        Apply computational modelling, simulation and artificial intelligence
+        to explore mechanisms, predict behaviour and identify promising pathways.
+
+    - title: "Validate"
+      icon: "ti-check"
+      content: >
+        Connect computational insights with experiments, measurements and
+        engineering analysis to test, refine and validate solutions.
+
+    - title: "Develop & Scale"
+      icon: "ti-settings"
+      content: >
+        Translate validated scientific insights into technologies, processes
+        and engineering solutions with practical potential for scale.

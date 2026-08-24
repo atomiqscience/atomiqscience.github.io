@@ -1,0 +1,57 @@
+################################# Services #################################
+
+service:
+  enable: true
+  title: "Our Services"
+
+  service_item:
+
+    - name: "Scientific & Engineering Research"
+      icon: "ti-vector"
+      image: "images/capabilities/scientific-research.svg"
+      content: >
+        Fundamental and applied research across physics, chemistry, materials
+        science and related disciplines to investigate complex scientific and
+        engineering challenges.
+
+    - name: "Multiscale Modelling & Simulations"
+      icon: "ti-layers"
+      image: "images/capabilities/computational-modelling.svg"
+      content: >
+        Scientific computing, atomistic and molecular modelling, materials simulations and data-driven approaches to understand and optimise complex systems.
+#        Computational modelling across atomistic, mesoscale and continuum
+#        scales to understand behaviour, predict performance and support
+#        engineering decisions.
+
+    - name: "Artificial Intelligence & Machine Learning"
+      icon: "ti-pulse"
+      image: "images/capabilities/artificial-intelligence.svg"
+      content: >
+        AI-enabled scientific modelling, predictive analytics, optimisation and machine-learning approaches for research and technology development.
+#        Scientific computing, artificial intelligence, machine learning and
+#        data-driven methods for prediction, discovery, optimization and
+#        intelligent scientific workflows.
+
+    - name: "Experimental Research & Validation"
+      icon: "ti-target"
+      image: "images/capabilities/experimental-research.svg"
+      content: >
+        Experimental research, validation and collaborative studies connecting computational predictions with real-world scientific investigation.
+#        Experimental research, characterization and validation to connect
+#        computational insights with physical evidence and engineering
+#        performance.
+
+    - name: "Technology Development & Innovation"
+      icon: "ti-light-bulb"
+      image: "images/capabilities/technology-innovation.svg"
+      content: >
+         Translation of scientific knowledge into technologies, processes, prototypes and scalable solutions with potential real-world impact.
+#        Translating scientific and engineering insights into technologies,
+#        prototypes, products and practical solutions with potential for scale.
+
+    - name: "Research Equipment & Scientific Infrastructure"
+      icon: "ti-settings"
+      image: "images/capabilities/scientific-software-data.svg"
+      content: >
+        Research equipment sourcing, scientific instrumentation, procurement
+        and infrastructure support for laboratories and R&D environments.

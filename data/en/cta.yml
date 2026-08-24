@@ -1,0 +1,15 @@
+############################# call to action ##############################
+
+cta:
+  enable: true
+  bg_image: "images/backgrounds/bg-white-wall.jpg"
+  bg_image_webp: "images/backgrounds/bg-white-wall.webp"
+
+  title: "Have a Scientific or Engineering Challenge?"
+
+  content: "Talk to ATOMIQ about research, simulation, AI, experimentation, technology development or scientific infrastructure."
+
+  button:
+    enable: true
+    label: "Discuss Your Challenge"
+    link: "#contact"

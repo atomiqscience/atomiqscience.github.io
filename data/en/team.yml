@@ -1,0 +1,61 @@
+############################### Team ############################
+
+team:
+  enable: true
+  title: "The ATOMIQ Team"
+
+  team_member:
+
+    - name: "Dr. Sudheer Ganisetti"
+      image: "images/team/01_Sudheer.png"
+      image_real: "images/team/51_Sudheer.png"
+      designation: "Co-founder & CTO"
+      content: "Technology Strategy & Vision • Multiscale Modelling • AI/ML • Scientific Software • R&D"
+
+    - name: "Ms. Poornima Dusetty"
+      image_real: "images/team/02_Poornima.png"
+      image: "images/team/02_Poornima.png"
+      designation: "Co-founder & CEO"
+      content: "Corporate Strategy • Business Development • Partnerships • Growth"
+
+    - name: "Dr. Subrahmanyam Bandaru"
+      image_real: "images/team/53_Bandaru.jpeg"
+      image: "images/team/03_Bandaru.png"
+      designation: "Chief Scientific Officer"
+      content: "Scientific R&D • Advanced Materials • Research Strategy • Scientific Excellence"
+
+    - name: "Dr. Paradesi Naidu Gollavilli"
+      image_real: "images/team/54_Gollavilli.jpeg"
+      image: "images/team/04_Gollavilli.png"
+      designation: "Head of Life Sciences & Biotech"
+      content: "Biotechnology • Biomedical Research • Life Sciences • Healthcare Applications"
+
+    - name: "Dr. Harsha Vardhan Reddy Maraka"
+      image_real: "images/team/55_Maraka.jpeg"
+      image: "images/team/05_Maraka.png"
+      designation: "Scientific Advisor"
+      content: "Thin Films • Nanoscience • Advanced Materials • Industry R&D"
+
+    - name: "Dr. Yedukondalu Neelam"
+      image_real: "images/team/56_Neelam.jpeg"
+      image: "images/team/06_Neelam.png"
+      designation: "Head of AI, Scientific Computing & Multiscale Modelling"
+      content: "AI/ML • Scientific Computing • Data-driven Modelling • Multiscale Simulation"
+
+    - name: "Dr. Ramakrishna Ramisetti"
+      image_real: "images/team/57_Ramisetti.jpg"
+      image: "images/team/07_Ramisetti.png"
+      designation: "Scientific Advisor"
+      content: "Energy Materials • Atmospheric Sciences • Scientific Advisory • Industry R&D"
+
+    - name: "Dr. Shanmukh Rao Samatham"
+      image_real: "images/team/58_Samatham.jpeg"
+      image: "images/team/08_Samatham.png"
+      designation: "Head of Advanced Materials & Experimental Labs"
+      content: "Advanced Materials • Functional Materials • Devices • Energy Technologies"
+
+    - name: "Dr. Sankari Sampath"
+      image_real: "images/team/59_Sampath.jpeg"
+      image: "images/team/09_Sampath.png"
+      designation: "Chief Product & Innovation Officer"
+      content: "Product Development • Scientific Software • Digital Solutions • Innovation"
