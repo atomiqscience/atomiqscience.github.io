@@ -30,11 +30,11 @@ team:
       designation: "Head of Life Sciences & Biotech"
       content: "Biotechnology • Biomedical Research • Life Sciences • Healthcare Applications"
 
-    - name: "Dr. Harsha Vardhan Reddy Maraka"
+    - name: "Dr. Harsha Vardhan M"
       image_real: "images/team/55_Maraka.jpeg"
       image: "images/team/05_Maraka.png"
       designation: "Scientific Advisor"
-      content: "Thin Films • Nanoscience • Advanced Materials • Industry R&D"
+      content: "Scientific & Business Advisory • Advanced Materials • Industry R&D"
 
     - name: "Dr. Yedukondalu Neelam"
       image_real: "images/team/56_Neelam.jpeg"
@@ -42,11 +42,11 @@ team:
       designation: "Head of AI, Scientific Computing & Multiscale Modelling"
       content: "AI/ML • Scientific Computing • Data-driven Modelling • Multiscale Simulation"
 
-    - name: "Dr. Ramakrishna Ramisetti"
+    - name: "Dr. Ramakrishna R"
       image_real: "images/team/57_Ramisetti.jpg"
       image: "images/team/07_Ramisetti.png"
       designation: "Scientific Advisor"
-      content: "Energy Materials • Atmospheric Sciences • Scientific Advisory • Industry R&D"
+      content: "Scientific & Business Advisory • Industry R&D"
 
     - name: "Dr. Shanmukh Rao Samatham"
       image_real: "images/team/58_Samatham.jpeg"
