@@ -42,11 +42,11 @@ team:
       designation: "Head of AI, Scientific Computing & Multiscale Modelling"
       content: "AI/ML • Scientific Computing • Data-driven Modelling • Multiscale Simulation"
 
-    - name: "Dr. Ramakrishna R"
-      image_real: "images/team/57_Ramisetti.jpg"
-      image: "images/team/07_Ramisetti.png"
-      designation: "Scientific Advisor"
-      content: "Scientific & Business Advisory • Industry R&D"
+#    - name: "Dr. Ramakrishna R"
+#      image_real: "images/team/57_Ramisetti.jpg"
+#      image: "images/team/07_Ramisetti.png"
+#      designation: "Scientific Advisor"
+#      content: "Scientific & Business Advisory • Industry R&D"
 
     - name: "Dr. S. Shanmukharao Samatham"
       image_real: "images/team/58_Samatham.jpeg"
